@@ -184,3 +184,19 @@ class ContractField(ModelSQL, ModelView):
                 'The Contract + Field tuple of the Working Shift Contract '
                 'Field must be unique.'),
             ]
+
+    def get_rec_name(self, name):
+        parts = []
+        if self.field:
+            parts.append(self.field.rec_name)
+        if self.contract:
+            parts.append(self.contract.rec_name)
+        return ' — '.join(parts) or super().get_rec_name(name)
+
+    @classmethod
+    def search_rec_name(cls, name, clause):
+        operator = 'AND' if clause[1].startswith(('!', 'not ')) else 'OR'
+        return [operator,
+            ('field.rec_name', *clause[1:]),
+            ('contract.rec_name', *clause[1:]),
+            ]
