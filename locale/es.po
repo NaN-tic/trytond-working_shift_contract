@@ -447,3 +447,19 @@ msgstr "Cancelar"
 msgctxt "wizard_button:working_shift.invoice_customers,dates,invoice:"
 msgid "Invoice"
 msgstr "Factura"
+
+msgctxt "model:working_shift.center,string:"
+msgid "Working Shift Center"
+msgstr "Centro del turno de trabajo"
+
+msgctxt "model:working_shift.contract,string:"
+msgid "Working Shift Contract"
+msgstr "Contrato de turno de trabajo"
+
+msgctxt "model:working_shift.contract.field,string:"
+msgid "Working Shift Contract Field"
+msgstr "Campo del contrato de turno de trabajo"
+
+msgctxt "model:working_shift.invoice_customers.dates,string:"
+msgid "Working Shift Invoice Customers Dates"
+msgstr "Fechas de facturación de los turnos de trabajo a los clientes"
